@@ -1,0 +1,314 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Learnings\\Samples\\WebAPI_Simple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EmployeeDb/True/SqlTable/dbo.Employees.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\webapi_simple.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:webapi_simple.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\webapi_simple.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:webapi_simple.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EC5917-BCDC-42C7-8DA7-53F70011AA0C}|..\\EmployeeWpf\\EmployeeWpf.csproj|d:\\learnings\\samples\\employeewpf\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EC5917-BCDC-42C7-8DA7-53F70011AA0C}|..\\EmployeeWpf\\EmployeeWpf.csproj|d:\\learnings\\samples\\employeewpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EC5917-BCDC-42C7-8DA7-53F70011AA0C}|..\\EmployeeWpf\\EmployeeWpf.csproj|d:\\learnings\\samples\\employeewpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EC5917-BCDC-42C7-8DA7-53F70011AA0C}|..\\EmployeeWpf\\EmployeeWpf.csproj|d:\\learnings\\samples\\employeewpf\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ushas\\AppData\\Local\\Temp\\rvyvuldb..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|d:\\learnings\\samples\\webapi_simple\\migrations\\20260508132650_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66830ED4-44A1-EEBA-1C36-D6C8F1E93EC2}|WebAPI_Simple.csproj|solutionrelative:migrations\\20260508132650_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ushas\\Downloads\\response_1776615744977.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 208,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\EmployeeWpf\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\EmployeeWpf\\MainWindow.xaml",
+              "ToolTip": "D:\\Learnings\\Samples\\EmployeeWpf\\MainWindow.xaml",
+              "RelativeToolTip": "..\\EmployeeWpf\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-28T06:35:27.107Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\EmployeeWpf\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeWpf\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\EmployeeWpf\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\EmployeeWpf\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAApwCsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:47:32.644Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AppDbContext.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\AppDbContext.cs",
+              "RelativeToolTip": "AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:02:03.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:01:24.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAFcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:56:33.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T13:05:40.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:12:10.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.Employees.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EmployeeDb/True/SqlTable/dbo.Employees.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EmployeeDb/True/SqlTable/dbo.Employees.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-08T13:35:25.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebAPI_Simple.csproj",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\WebAPI_Simple.csproj",
+              "RelativeDocumentMoniker": "WebAPI_Simple.csproj",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\WebAPI_Simple.csproj",
+              "RelativeToolTip": "WebAPI_Simple.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-11T06:40:10.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-11T06:48:12.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:21:43.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeModel.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\EmployeeWpf\\EmployeeModel.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeWpf\\EmployeeModel.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\EmployeeWpf\\EmployeeModel.cs",
+              "RelativeToolTip": "..\\EmployeeWpf\\EmployeeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T06:39:31.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:43:21.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "rvyvuldb..sql",
+              "DocumentMoniker": "C:\\Users\\ushas\\AppData\\Local\\Temp\\rvyvuldb..sql",
+              "ToolTip": "C:\\Users\\ushas\\AppData\\Local\\Temp\\rvyvuldb..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-07T14:14:06.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260508132650_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\Migrations\\20260508132650_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260508132650_InitialCreate.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\Migrations\\20260508132650_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260508132650_InitialCreate.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:26:50.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:30:37.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "response_1776615744977.json",
+              "DocumentMoniker": "C:\\Users\\ushas\\Downloads\\response_1776615744977.json",
+              "ToolTip": "C:\\Users\\ushas\\Downloads\\response_1776615744977.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T16:22:40.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WebAPI_Simple",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\WebAPI_Simple\\WebAPI_Simple.csproj",
+              "RelativeDocumentMoniker": "WebAPI_Simple.csproj",
+              "ToolTip": "D:\\Learnings\\Samples\\WebAPI_Simple\\WebAPI_Simple.csproj",
+              "RelativeToolTip": "WebAPI_Simple.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-23T13:46:10.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\Learnings\\Samples\\EmployeeWpf\\packages.config",
+              "RelativeDocumentMoniker": "..\\EmployeeWpf\\packages.config",
+              "ToolTip": "D:\\Learnings\\Samples\\EmployeeWpf\\packages.config",
+              "RelativeToolTip": "..\\EmployeeWpf\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-13T06:30:51.104Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

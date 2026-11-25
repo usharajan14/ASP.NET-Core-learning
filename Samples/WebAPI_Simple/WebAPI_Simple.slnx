@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../EmployeeWpf/EmployeeWpf.csproj" Id="a0ec5917-bcdc-42c7-8da7-53f70011aa0c" />
+  <Project Path="WebAPI_Simple.csproj" />
+</Solution>
