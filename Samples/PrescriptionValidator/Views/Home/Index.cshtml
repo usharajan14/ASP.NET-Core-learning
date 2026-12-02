@@ -1,0 +1,17 @@
+@model PrescriptionValidator.Models.PrescriptionViewModel
+@{ ViewData["Title"] = "Prescription Validator"; }
+<div class="mx-auto" style="max-width: 900px;">
+    <div class="mb-4"><h1 class="display-6 mb-2">Prescription validator</h1><p class="text-muted mb-0">Check whether common spectacle-prescription values are present and within plausible ranges.</p></div>
+    @if (Model.IsValidated) { <div class="alert alert-success" role="status"><strong>Prescription looks plausible.</strong> All six values passed the range and format checks.</div> }
+    else if (ViewContext.HttpContext.Request.Method == "POST") { <div class="alert alert-danger" role="alert"><strong>Please correct the highlighted fields.</strong> Your entries were kept so you can fix them.</div> }
+    <form asp-action="Index" method="post" novalidate>
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+        <div class="row g-4">
+            <div class="col-md-6"><section class="card h-100 shadow-sm"><div class="card-header bg-primary text-white"><strong>Right eye (OD)</strong></div><div class="card-body"><partial name="_EyeFields" model='("Right", Model.RightSph, Model.RightCyl, Model.RightAxis)' /></div></section></div>
+            <div class="col-md-6"><section class="card h-100 shadow-sm"><div class="card-header bg-success text-white"><strong>Left eye (OS)</strong></div><div class="card-body"><partial name="_EyeFields" model='("Left", Model.LeftSph, Model.LeftCyl, Model.LeftAxis)' /></div></section></div>
+        </div>
+        <button type="submit" class="btn btn-dark mt-4 px-4">Validate prescription</button>
+    </form>
+    <div class="small text-muted mt-4 border-top pt-3">Ranges used: SPH −20.00 to +20.00 D; CYL −10.00 to +10.00 D; Axis 0–180 whole degrees. This is a format/range check, not medical advice.</div>
+    <div class="small mt-3 p-3 bg-light border rounded"><strong>Manual improvement to initial AI output:</strong> Axis validation was changed to require a whole number, with a field-specific message. A decimal Axis such as <code>90.5</code> is rejected instead of being silently rounded.</div>
+</div>

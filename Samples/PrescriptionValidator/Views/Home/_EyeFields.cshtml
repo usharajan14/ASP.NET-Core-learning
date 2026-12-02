@@ -1,0 +1,5 @@
+@model (string Eye, string? Sph, string? Cyl, string? Axis)
+@{ var p = Model.Eye; }
+<div class="mb-3"><label class="form-label" for="@p-Sph">SPH (diopters)</label><input class="form-control" id="@p-Sph" name="@(p)Sph" value="@Model.Sph" placeholder="e.g. -2.25" inputmode="decimal" /><span class="text-danger small">@Html.ValidationMessage($"{p}Sph")</span></div>
+<div class="mb-3"><label class="form-label" for="@p-Cyl">CYL (diopters)</label><input class="form-control" id="@p-Cyl" name="@(p)Cyl" value="@Model.Cyl" placeholder="e.g. -0.75" inputmode="decimal" /><span class="text-danger small">@Html.ValidationMessage($"{p}Cyl")</span></div>
+<div><label class="form-label" for="@p-Axis">Axis (degrees)</label><input class="form-control" id="@p-Axis" name="@(p)Axis" value="@Model.Axis" placeholder="e.g. 90" inputmode="numeric" /><span class="text-danger small">@Html.ValidationMessage($"{p}Axis")</span></div>

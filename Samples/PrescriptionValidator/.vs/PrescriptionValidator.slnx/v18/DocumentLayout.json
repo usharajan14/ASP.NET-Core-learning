@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|c:\\users\\ushas\\documents\\codex\\2026-12-02\\here-s-the-full-requirement-build\\prescriptionvalidator\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|c:\\users\\ushas\\documents\\codex\\2026-12-02\\here-s-the-full-requirement-build\\prescriptionvalidator\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|c:\\users\\ushas\\documents\\codex\\2026-12-02\\here-s-the-full-requirement-build\\prescriptionvalidator\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|c:\\users\\ushas\\documents\\codex\\2026-12-02\\here-s-the-full-requirement-build\\prescriptionvalidator\\views\\home\\_eyefields.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|solutionrelative:views\\home\\_eyefields.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|c:\\users\\ushas\\documents\\codex\\2026-12-02\\here-s-the-full-requirement-build\\prescriptionvalidator\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|c:\\users\\ushas\\documents\\codex\\2026-12-02\\here-s-the-full-requirement-build\\prescriptionvalidator\\models\\prescriptionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|solutionrelative:models\\prescriptionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|c:\\users\\ushas\\documents\\codex\\2026-12-02\\here-s-the-full-requirement-build\\prescriptionvalidator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02AFE80-4895-6B88-5719-50A319E88651}|PrescriptionValidator.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 171,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_EyeFields.cshtml",
+              "DocumentMoniker": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\Home\\_EyeFields.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_EyeFields.cshtml",
+              "ToolTip": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\Home\\_EyeFields.cshtml",
+              "RelativeToolTip": "Views\\Home\\_EyeFields.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T05:17:23.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrescriptionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Models\\PrescriptionViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\PrescriptionViewModel.cs",
+              "ToolTip": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Models\\PrescriptionViewModel.cs",
+              "RelativeToolTip": "Models\\PrescriptionViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvyIAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:17:01.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:16:48.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T05:17:25.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T05:17:26.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T05:17:28.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ushas\\Documents\\Codex\\2026-12-02\\here-s-the-full-requirement-build\\PrescriptionValidator\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:17:31.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
